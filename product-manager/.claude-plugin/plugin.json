@@ -1,0 +1,8 @@
+{
+  "name": "product-manager",
+  "description": "A PM thinking toolkit that walks product managers through the full process from raw idea to finalized PRD — with brainstorming, research synthesis, user flow diagramming, UI mockup generation, and structured PRD creation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Caleb Lewallen"
+  }
+}
